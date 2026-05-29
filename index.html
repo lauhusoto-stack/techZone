@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>ThechZone — Tienda tecnológica</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="container header-inner">
+				<a class="logo" href="#">ThechZone</a>
+				<nav class="main-nav" id="mainNav">
+					<a href="#">Inicio</a>
+					<a href="#productos">Productos</a>
+					<a href="#ofertas">Ofertas</a>
+					<a href="#contacto">Contacto</a>
+				</nav>
+				<div class="header-actions">
+					<button class="icon-btn theme-toggle" id="themeToggle" aria-label="Cambiar tema">🌙</button>
+					<button class="icon-btn search-toggle" aria-label="Buscar">🔍</button>
+					<div class="cart">
+						<button class="icon-btn" id="cartBtn" aria-label="Carrito">🛒<span class="cart-count" id="cartCount">0</span></button>
+					</div>
+					<button class="hamburger" id="hamburger" aria-label="Menú">☰</button>
+				</div>
+			</div>
+			<div class="search-bar" id="searchBar">
+				<div class="container">
+					<input type="search" placeholder="Buscar productos, marcas..." id="searchInput" />
+				</div>
+			</div>
+		</header>
+
+		<main>
+			<section class="hero">
+				<div class="container hero-inner">
+					<div class="hero-copy">
+						<h1>Lo último en tecnología para tu vida</h1>
+						<p>Encuentra laptops, accesorios, smart home y más con envío rápido.</p>
+						<a class="btn primary" href="#productos">Ver productos</a>
+					</div>
+					<div class="hero-visual">
+						<div class="device-stack">
+							<div class="device device-1"></div>
+							<div class="device device-2"></div>
+							<div class="device device-3"></div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="section container" id="productos">
+				<h2 class="section-title">Productos destacados</h2>
+				<div class="products-grid">
+					<!-- Producto 1 -->
+					<article class="product-card">
+						<div class="product-media"><img src="https://via.placeholder.com/360x240?text=Laptop" alt="Laptop"/></div>
+						<div class="product-body">
+							<h3 class="product-title">Laptop Pro 14"</h3>
+							<p class="product-price">$1,299</p>
+							<button class="btn add-to-cart">Agregar al carrito</button>
+						</div>
+					</article>
+
+					<!-- Producto 2 -->
+					<article class="product-card">
+						<div class="product-media"><img src="https://via.placeholder.com/360x240?text=Auriculares" alt="Auriculares"/></div>
+						<div class="product-body">
+							<h3 class="product-title">Auriculares Wireless X</h3>
+							<p class="product-price">$199</p>
+							<button class="btn add-to-cart">Agregar al carrito</button>
+						</div>
+					</article>
+
+					<!-- Producto 3 -->
+					<article class="product-card">
+						<div class="product-media"><img src="https://via.placeholder.com/360x240?text=Smartphone" alt="Smartphone"/></div>
+						<div class="product-body">
+							<h3 class="product-title">Smartphone Z</h3>
+							<p class="product-price">$899</p>
+							<button class="btn add-to-cart">Agregar al carrito</button>
+						</div>
+					</article>
+
+					<!-- Producto 4 -->
+					<article class="product-card">
+						<div class="product-media"><img src="https://via.placeholder.com/360x240?text=Smart%20Watch" alt="Smart Watch"/></div>
+						<div class="product-body">
+							<h3 class="product-title">Smart Watch SE</h3>
+							<p class="product-price">$249</p>
+							<button class="btn add-to-cart">Agregar al carrito</button>
+						</div>
+					</article>
+				</div>
+			</section>
+
+			<section class="section container" id="ofertas">
+				<h2 class="section-title">Ofertas exclusivas</h2>
+				<div class="offers">
+					<div class="offer-card">Up to 30% en accesorios</div>
+					<div class="offer-card">Envío gratis en pedidos > $99</div>
+					<div class="offer-card">Garantía extendida disponible</div>
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<div class="container footer-inner">
+				<div class="footer-grid">
+					<div class="footer-col about">
+						<a class="logo" href="#">ThechZone</a>
+						<p class="muted">Tienda líder en tecnología: dispositivos, accesorios y soluciones para tu día a día.</p>
+					</div>
+					<div class="footer-col links">
+						<h4>Enlaces</h4>
+						<a href="#productos">Productos</a>
+						<a href="#ofertas">Ofertas</a>
+						<a href="#contacto">Contacto</a>
+					</div>
+					<div class="footer-col newsletter">
+						<h4>Suscríbete</h4>
+						<p class="muted small">Recibe ofertas y novedades directamente en tu correo.</p>
+						<form id="newsletterForm" class="newsletter-form">
+							<input type="email" id="newsletterEmail" placeholder="tu@correo.com" aria-label="Email" required />
+							<button class="btn" type="submit">Suscribirme</button>
+						</form>
+					</div>
+					<div class="footer-col social">
+						<h4>Síguenos</h4>
+						<div class="social-icons">
+							<a href="#" aria-label="Facebook" class="icon">📘</a>
+							<a href="#" aria-label="Twitter" class="icon">🐦</a>
+							<a href="#" aria-label="Instagram" class="icon">📸</a>
+							<a href="#" aria-label="LinkedIn" class="icon">💼</a>
+						</div>
+					</div>
+				</div>
+				<div class="footer-bottom">
+					<p class="muted">© 2026 ThechZone — Todos los derechos reservados</p>
+					<nav class="footer-nav">
+						<a href="#">Términos</a>
+						<a href="#">Privacidad</a>
+					</nav>
+				</div>
+			</div>
+		</footer>
+
+		<div id="toast" class="toast" aria-live="polite"></div>
+
+		<script src="script.js" defer></script>
+	</body>
+</html>
